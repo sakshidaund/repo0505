@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Animated Login Form</title>
+<style>
+  /* Basic reset */
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    height: 100vh;
+    margin: 0;
+    background: #6a11cb;  /* nice gradient background */
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  .login-form {
+    background: white;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeSlideIn 0.6s forwards ease-out;
+  }
+
+  @keyframes fadeSlideIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .login-form h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: #333;
+  }
+
+  .login-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #555;
+  }
+
+  .login-form input {
+    width: 100%;
+    padding: 0.5rem 0.7rem;
+    margin-bottom: 1.2rem;
+    border: 1.5px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+
+  .login-form input:focus {
+    border-color: #2575fc;
+    outline: none;
+  }
+
+  .login-form button {
+    width: 100%;
+    padding: 0.7rem;
+    background: #2575fc;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .login-form button:hover {
+    background: #1a54d1;
+  }
+</style>
+</head>
+<body>
+
+<form class="login-form">
+  <h2>Login</h2>
+  <label for="username">Username</label>
+  <input type="text" id="username" placeholder="Enter username" required />
+
+  <label for="password">Password</label>
+  <input type="password" id="password" placeholder="Enter password" required />
+
+  <button type="submit">Sign In</button>
+</form>
+
+</body>
+</html>
